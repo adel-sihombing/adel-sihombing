@@ -1,0 +1,165 @@
+{
+  "version": 1,
+  "login": "adel-sihombing",
+  "seed": "#A8D8FF",
+  "seedFromAvatar": false,
+  "scheme": "tonalSpot",
+  "motion": true,
+  "iconFill": true,
+  "order": [
+    "hero",
+    "socials",
+    "about",
+    "stack",
+    "projects",
+    "stats",
+    "streak",
+    "wave",
+    "buttons"
+  ],
+  "hidden": [
+    "streak",
+    "stack"
+  ],
+  "hero": {
+    "greeting": "Hi, I'm",
+    "name": "Adel Phonsa",
+    "subtitle": "“Growing Through Data, One Insight at a Time”             2nd-Year Data Science Student I UNESA",
+    "typing": true,
+    "avatarShape": "cookie12",
+    "chips": [
+      {
+        "icon": "location_on",
+        "label": "Surabaya, Indonesia"
+      },
+      {
+        "icon": "code",
+        "label": "TypeScript · Python"
+      }
+    ]
+  },
+  "about": {
+    "title": "About me",
+    "items": [
+      {
+        "icon": "psychology",
+        "label": "Open to collaborate on cool projects"
+      },
+      {
+        "icon": "mail",
+        "label": "Happy to chat about tech & ideas"
+      },
+      {
+        "icon": "domain",
+        "label": "Studying & building things at campus"
+      }
+    ]
+  },
+  "stack": {
+    "title": "Tech stack",
+    "groups": [
+      {
+        "title": "Main",
+        "items": [
+          {
+            "icon": "brand:typescript",
+            "label": "TypeScript"
+          },
+          {
+            "icon": "brand:python",
+            "label": "Python"
+          },
+          {
+            "icon": "brand:postgresql",
+            "label": "sql"
+          }
+        ]
+      },
+      {
+        "title": "Tools",
+        "items": [
+          {
+            "icon": "brand:git",
+            "label": "Git"
+          },
+          {
+            "icon": "brand:figma",
+            "label": "Figma"
+          },
+          {
+            "icon": "brand:github",
+            "label": "GitHub"
+          },
+          {
+            "icon": "brand:gmail",
+            "label": "Gmail"
+          }
+        ]
+      }
+    ]
+  },
+  "projects": {
+    "source": "pinned",
+    "repos": [],
+    "overrides": {
+      "uas-kid": {
+        "text": "Implementasi keamanan dokumen digital menggunakan Python, SHA-256, AES-GCM, dan Ed25519."
+      }
+    },
+    "empty": "No description yet.",
+    "fork": "Fork"
+  },
+  "stats": {
+    "title": "GitHub activity",
+    "stars": "Stars earned",
+    "contributions": "Contributions this year",
+    "repos": "Public repos",
+    "followers": "Followers",
+    "calendar": "Last 23 days",
+    "weekdays": "SMTWTFS",
+    "languages": "Languages across my repositories",
+    "showLanguages": true
+  },
+  "streak": {
+    "title": "Streak",
+    "current": "Current streak",
+    "longest": "Longest this year",
+    "days": "days"
+  },
+  "socials": {
+    "items": [
+      {
+        "icon": "brand:maildotru",
+        "url": "phonsaadel@gmail.com"
+      },
+      {
+        "icon": "brand:github",
+        "url": "https://github.com/adel-sihombing"
+      },
+      {
+        "icon": "brand:workplace",
+        "url": "https://www.linkedin.com/in/adel-phonsa-sihombing-13052842a/"
+      }
+    ],
+    "variant": "icon",
+    "fill": "tonal",
+    "card": true,
+    "shape": "pill"
+  },
+  "buttons": {
+    "items": [
+      {
+        "icon": "language",
+        "label": "My Linked in",
+        "url": "https://www.linkedin.com/in/adel-phonsa-sihombing-13052842a/",
+        "style": "tonal"
+      },
+      {
+        "icon": "book_2",
+        "label": "All repositories",
+        "url": "https://github.com/adel-sihombing?tab=repositories",
+        "style": "tonal"
+      }
+    ]
+  }
+}
