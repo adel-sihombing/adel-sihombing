@@ -1,0 +1,258 @@
+{
+ "key": "4ab88956",
+ "stars": 0,
+ "contributions": 87,
+ "repos": 13,
+ "followers": 8,
+ "languages": [
+  [
+   "Jupyter Notebook",
+   2504904
+  ],
+  [
+   "JavaScript",
+   362557
+  ],
+  [
+   "TypeScript",
+   189720
+  ],
+  [
+   "CSS",
+   24692
+  ],
+  [
+   "Python",
+   13774
+  ],
+  [
+   "HTML",
+   1058
+  ],
+  [
+   "Standard ML",
+   192
+  ]
+ ],
+ "days": [
+  [
+   {
+    "c": 0,
+    "day": 6,
+    "today": false
+   },
+   {
+    "c": 0,
+    "day": 7,
+    "today": false
+   },
+   {
+    "c": 1,
+    "day": 8,
+    "today": false
+   },
+   {
+    "c": 5,
+    "day": 9,
+    "today": false
+   },
+   {
+    "c": 0,
+    "day": 10,
+    "today": false
+   },
+   {
+    "c": 0,
+    "day": 11,
+    "today": false
+   },
+   {
+    "c": 0,
+    "day": 12,
+    "today": false
+   }
+  ],
+  [
+   {
+    "c": 0,
+    "day": 13,
+    "today": false
+   },
+   {
+    "c": 0,
+    "day": 14,
+    "today": false
+   },
+   {
+    "c": 0,
+    "day": 15,
+    "today": false
+   },
+   {
+    "c": 10,
+    "day": 16,
+    "today": false
+   },
+   {
+    "c": 0,
+    "day": 17,
+    "today": false
+   },
+   {
+    "c": 0,
+    "day": 18,
+    "today": false
+   },
+   {
+    "c": 0,
+    "day": 19,
+    "today": false
+   }
+  ],
+  [
+   {
+    "c": 4,
+    "day": 20,
+    "today": false
+   },
+   {
+    "c": 0,
+    "day": 21,
+    "today": false
+   },
+   {
+    "c": 16,
+    "day": 22,
+    "today": true
+   },
+   null,
+   null,
+   null,
+   null
+  ]
+ ],
+ "streak": {
+  "current": 1,
+  "longest": 2
+ },
+ "pins": [],
+ "all": [
+  {
+   "name": "adel-sihombing",
+   "url": "https://github.com/adel-sihombing/adel-sihombing",
+   "text": "My GitHub profile",
+   "fork": false,
+   "stars": 0,
+   "language": null,
+   "topics": []
+  },
+  {
+   "name": "adel-expressive-profile",
+   "url": "https://github.com/adel-sihombing/adel-expressive-profile",
+   "text": "Personal GitHub profile README generator & auto-updater",
+   "fork": false,
+   "stars": 0,
+   "language": "JavaScript",
+   "topics": []
+  },
+  {
+   "name": "PSD-Anime-Emotion-Analysis",
+   "url": "https://github.com/adel-sihombing/PSD-Anime-Emotion-Analysis",
+   "text": "Digital Signal Processing project for acoustic feature extraction and anime voice emotion analysis.",
+   "fork": false,
+   "stars": 0,
+   "language": "Jupyter Notebook",
+   "topics": []
+  },
+  {
+   "name": "uas-kid",
+   "url": "https://github.com/adel-sihombing/uas-kid",
+   "text": "Implementasi keamanan dokumen digital menggunakan Python, SHA-256, AES-GCM, dan Ed25519.",
+   "fork": false,
+   "stars": 0,
+   "language": "Jupyter Notebook",
+   "topics": []
+  },
+  {
+   "name": "Data-Wrangling-Jawa-Timur-2024",
+   "url": "https://github.com/adel-sihombing/Data-Wrangling-Jawa-Timur-2024",
+   "text": "Implementasi proses data wrangling untuk mengintegrasikan data harga pangan, cuaca, dan karakteristik wilayah di Jawa Timur tahun 2024",
+   "fork": false,
+   "stars": 0,
+   "language": "Jupyter Notebook",
+   "topics": []
+  },
+  {
+   "name": "blockchain-technology-text-mining",
+   "url": "https://github.com/adel-sihombing/blockchain-technology-text-mining",
+   "text": "Web scraping, text preprocessing, exploratory data analysis, and feature engineering of scientific articles on Blockchain Technology using Python.",
+   "fork": false,
+   "stars": 0,
+   "language": "Jupyter Notebook",
+   "topics": []
+  },
+  {
+   "name": "Text-Clustering",
+   "url": "https://github.com/adel-sihombing/Text-Clustering",
+   "text": "Supervised and Unsupervised Learning using Python",
+   "fork": false,
+   "stars": 0,
+   "language": "Jupyter Notebook",
+   "topics": []
+  },
+  {
+   "name": "Text-Similarity",
+   "url": "https://github.com/adel-sihombing/Text-Similarity",
+   "text": "A Python-based text processing project exploring text similarity techniques, including Cosine Similarity, Jaccard Similarity, and TF-IDF for document comparison and retrieval.",
+   "fork": false,
+   "stars": 0,
+   "language": "Jupyter Notebook",
+   "topics": []
+  },
+  {
+   "name": "Text-Feature-Engineering-and-Word2Vec-Visualization",
+   "url": "https://github.com/adel-sihombing/Text-Feature-Engineering-and-Word2Vec-Visualization",
+   "text": "A Python-based text processing project demonstrating One-Hot Encoding, Bag of Words, TF-IDF, tokenization, and Word2Vec embeddings, with UMAP visualization of word vectors.",
+   "fork": false,
+   "stars": 0,
+   "language": null,
+   "topics": []
+  },
+  {
+   "name": "Web-Scraping-Text-Processing",
+   "url": "https://github.com/adel-sihombing/Web-Scraping-Text-Processing",
+   "text": "A Python project exploring web scraping with HTTP requests and APIs, along with basic text processing.",
+   "fork": false,
+   "stars": 0,
+   "language": "Jupyter Notebook",
+   "topics": []
+  },
+  {
+   "name": "redred-hand-gesture",
+   "url": "https://github.com/adel-sihombing/redred-hand-gesture",
+   "text": "A hand gesture recognition project inspired by CORTIS' “REDRED”❤️💚",
+   "fork": false,
+   "stars": 0,
+   "language": "Python",
+   "topics": []
+  },
+  {
+   "name": "Pilihin-Thrift-Marketplace-UI-UX-Design-HCI-Project-",
+   "url": "https://github.com/adel-sihombing/Pilihin-Thrift-Marketplace-UI-UX-Design-HCI-Project-",
+   "text": "An HCI project focused on UI/UX design, we created a marketplace application called “Pilih.In”, a multi-category thrift platform that provides a buying and selling experience for second-hand goods across various categories such as fashion, electronics, accessories, skincare, and more.",
+   "fork": false,
+   "stars": 0,
+   "language": null,
+   "topics": []
+  },
+  {
+   "name": "dijkstra-algorithm-project",
+   "url": "https://github.com/adel-sihombing/dijkstra-algorithm-project",
+   "text": "Shortest route finder using Dijkstra Algorithm with Python Tkinter GUI",
+   "fork": false,
+   "stars": 0,
+   "language": "Python",
+   "topics": []
+  }
+ ]
+}
